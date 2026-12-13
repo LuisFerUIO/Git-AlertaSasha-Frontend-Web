@@ -50,8 +50,8 @@ export function SiteFooter() {
       <div className="container">
         <div className="footer-card">
           <div className="footer-grid">
-            <div className="footer-opensource">
-              <span className="opensource-pill">
+            <div className="footer-social">
+              <span className="social-pill">
                 <svg
                   width="14"
                   height="14"
@@ -63,19 +63,17 @@ export function SiteFooter() {
                   strokeLinejoin="round"
                   aria-hidden="true"
                 >
-                  <polyline points="16 18 22 12 16 6" />
-                  <polyline points="8 6 2 12 8 18" />
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
                 </svg>
-                <span>Proyecto Open Source &middot; Impacto social</span>
+                <span>Proyecto social &middot; Bienestar animal</span>
               </span>
 
-              <h2 className="footer-heading">Tecnología abierta para el bienestar animal</h2>
+              <h2 className="footer-heading">Tecnología con propósito para el bienestar animal</h2>
 
               <p className="footer-description">
-                Alerta Sasha es una iniciativa social que será publicada como proyecto de código
-                abierto (<strong>Open Source</strong>) para que activistas, rescatistas y
-                desarrolladores puedan usarla, auditarla y mejorarla en comunidad. Creada e
-                impulsada por{' '}
+                Alerta Sasha es un <strong>proyecto social</strong> diseñado para fortalecer la
+                labor de activistas, rescatistas y comunidades comprometidas con la protección de
+                las mascotas. Creado e impulsado por{' '}
                 <a
                   className="inline-link"
                   href={CREATOR_URL}
@@ -187,7 +185,7 @@ export function SiteFooter() {
           </div>
 
           <div className="footer-bottom">
-            <span>&copy; 2026 Alerta Sasha &middot; Iniciativa social Open Source</span>
+            <span>&copy; 2026 Alerta Sasha &middot; Proyecto social</span>
             <span className="footer-note">
               <span className="footer-pulse" aria-hidden="true" />
               <span>Hecho con vocación de servicio para cada mascota</span>
