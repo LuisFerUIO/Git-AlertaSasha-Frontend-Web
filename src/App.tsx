@@ -70,6 +70,12 @@ export function App() {
       <PulseCanvas />
 
       <header>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W3B2V939"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
         <div className="container header-inner">
           <div className="brand" aria-label="Alerta Sasha">
             <span className="brand-mark" aria-hidden="true">
