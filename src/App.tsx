@@ -70,7 +70,6 @@ export function App() {
       <PulseCanvas />
 
       <header>
-
         <div className="container header-inner">
           <div className="brand" aria-label="Alerta Sasha">
             <span className="brand-mark" aria-hidden="true">
